@@ -1,0 +1,7 @@
+[build]
+  publish = "public"
+
+[build.environment]
+  # The removal password is chosen by a person, so it may be an ordinary word that
+  # also appears in the page text. Without this, such a match would fail the build.
+  SECRETS_SCAN_OMIT_KEYS = "REMOVE_PASSWORD"
